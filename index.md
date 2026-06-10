@@ -29,5 +29,6 @@ The content catalog for this wiki. Read this first when answering a query, then 
 - [[concepts/GraphRAG]] — graph-based RAG used in the Graph Building stage · 1 source
 - [[concepts/MiroFish Workflow]] — the 5-stage seed→report pipeline · 1 source
 
-## Notes (1)
+## Notes (2)
 - [[notes/MiroFish Explainer (EN-TH)]] — bilingual EN/TH summary of MiroFish · 2026-06-10
+- [[notes/CLO Portal Color Schema]] — frontend design tokens from the Figma team library · 2026-06-10
