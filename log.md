@@ -16,3 +16,8 @@ Append-only chronological record of wiki activity. Each entry starts with `## [Y
 
 ## [2026-06-10] query | summarize MiroFish in EN + TH
 - read: entities/MiroFish, concepts/* → filed notes/MiroFish Explainer (EN-TH)
+
+## [2026-06-10] note | CLO Portal color schema
+- created: notes/CLO Portal Color Schema (Figma team library → Tailwind v4 design tokens)
+- updated: index
+- notes: paired with PR Napat0609/Nextjs-AI-agent#1 (globals.css color tokens)
